@@ -1,4 +1,4 @@
-"""Whyforia ep. 008 mix: narrator lines + a few short, quiet music moments from score.py.
+"""Whyforia ep. 009 mix: narrator lines + a few short, quiet music moments from score.py.
 
 Usage: python3 sound/ep009/ep009_mix.py <lines.json> <voice_dir> <out.wav> <timeline.json> [--words]
   voice_dir has <id>.wav per line (tts-lines output). --words adds per-word times (faster-whisper) to the
@@ -26,15 +26,11 @@ IDS = [l["id"] for l in LINES]
 GAP = 0.8
 SECTION_GAP = 2.0
 GAPS = {
-    "a3": 1.0, "a4": 1.0, "a5": 1.2, "a7": 1.4,
-    "b3": 0.9, "b8": 1.0, "b11": 1.0,
-    "c1": 1.0, "c7": 1.2, "c13": 1.2, "c14": 1.0,
-    "d8": 1.2, "d8b": 1.0, "d12b": 1.0, "d15": 1.2, "d17": 1.2,
-    "e4": 1.0, "e6": 1.4, "e12": 1.4,
-    "f3": 1.2, "f5": 1.2, "f6": 1.2, "f15": 1.2, "f17": 1.0, "f24": 1.2,
-    "g1": 1.0, "g8": 1.2, "g10": 1.2,
-    "h4": 1.2, "h6": 1.4, "h7": 1.2, "h9": 1.2, "h10": 1.4, "h11": 2.4,
-    "i0": 1.0, "i4": 1.2, "i5": 1.4, "i6": 1.4,
+    "a1": 1.0, "a3": 1.0, "a4": 1.0, "a5": 1.2, "a7": 1.4, "b3b": 0.9, "b6": 1.0, "b8": 1.2, "b9b": 1.2, "b10": 1.0, "b11": 1.0,
+    "c3": 0.9, "c4": 1.0, "c6": 1.2, "c6b": 1.0, "c6c": 1.2, "c7": 1.4, "c8": 1.0, "d2": 1.1, "d4b": 1.1, "d8": 1.6, "d9": 1.2, "d10": 1.0,
+    "e1": 1.1, "e2": 1.2, "e5": 1.2, "e6b": 1.1, "e7": 1.2, "e8": 1.4, "e9": 1.0, "f3": 2.0, "f4": 1.6, "f5": 1.6, "f6": 1.2, "f8": 1.4, "f10": 1.6,
+    "g1b": 1.0, "g2": 1.4, "g3": 2.0, "g3b": 1.4, "g5": 1.4, "g6": 1.4, "g7": 1.3, "g8": 1.8, "g9": 1.4, "h3b": 1.2, "h5": 1.2, "h6": 2.0,
+    "i1": 1.1, "i2": 1.3, "i3": 1.6, "i4": 1.6, "i5": 1.4, "i6b": 1.3, "i7": 1.4, "i8": 1.8, "i9": 1.8, "i10": 1.3, "i11": 1.3, "i12": 1.8, "i13": 1.6,
 }
 LEAD_IN = 1.6     # music alone before the first word
 TAIL = 6.0        # after the last word
@@ -44,16 +40,16 @@ TAIL = 6.0        # after the last word
 # Each moment = (first line, last line, layers {name: level}); fades in ~3 s, fades out ~4.5 s,
 # ends exactly with its last line. Moments never overlap (checked below). Everything else: voice only.
 MOMENTS = [
-    ("a0", "a3", dict(warm=.35)),                # cold open: launch night, Maya at the door
-    ("b8", "b11", dict(warm=.4)),                # two lines on the test, "the best dad ever"
-    ("c8", "c13", dict(warm=.4)),                # the first steps he looks up too late for
-    ("d14", "d17", dict(hum=.3)),                # the school play, the empty seat
-    ("f0", "f3", dict(warm=.4)),                 # Leo leaves for college, the hand in the back window
-    ("g5", "g9", dict(warm=.4)),                 # sixtieth birthday: Sam, the baby girl
-    ("h1", "h5", dict(hum=.35)),                 # the servers shut down, the face in the dark glass
-    ("i2", "i7", dict(warm=.45)),                # one more chance: "Yeah. I'm coming."
+    ("a0", "a3", dict(pulse=.35, hum=.25)),      # one kick away
+    ("b7", "b8", dict(warm=.4)),                 # the jar and the blue door
+    ("c5", "c7", dict(warm=.35)),                # the first dance, the photo
+    ("f0", "f2", dict(pulse=.4)),                # one, two, three, four, five, six
+    ("f6", "f7b", dict(warm=.45)),               # it's enough for all of it
+    ("g4", "g6", dict(hum=.35)),                 # sunrise, the jar
+    ("h4", "h6", dict(warm=.35)),                # I needed you in the room
+    ("i8", "i12", dict(warm=.45)),               # you almost had it; the photo
 ]
-BOOMS = ["a5", "e6", "h4"]                       # the door closes; his dad is gone; the screen goes black
+BOOMS = ["f4", "g3", "g9"]                       # it goes in; zero; he hears it
 WHOOSH = ["b0", "c0", "d0", "e0", "f0", "g0", "h0", "i0"]   # a soft air move under each chapter stamp
 LAYERS = ("hum", "pulse", "warm")
 FADE_IN, FADE_OUT = 3.0, 4.5

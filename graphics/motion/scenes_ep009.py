@@ -300,7 +300,7 @@ def _(c,t,d): darkroom(c,t); bigphone(c,"dan26",lambda x,y,w,h:(appbg(c,x,y,w,h)
 @shot("f9",1)
 def _(c,t,d):
     darkroom(c,t,"3A2A10",960,520,CORAL,.35); s=9*60-int(t*1.5)
-    bigphone(c,"dan26",lambda x,y,w,h:(appbg(c,x,y,w,h),T(c,"NEXT GAME",x+w/2,y+h*.32,76,WHITE,face="Bebas Neue",bold=False),T(c,f"{s//60:02d}:{s%60:02d}",x+w/2,y+h*.50,150,LUCK2,face="Space Mono"),rrect(c,x+w*.12,y+h*.64,w*.76,110,55),fillstroke(c,mix(LUCK,WHITE,.18+.18*math.sin(t*6)),6),T(c,"BET $41,000",x+w/2,y+h*.64+74,50)),t=t)
+    bigphone(c,"dan26",lambda x,y,w,h:(appbg(c,x,y,w,h),T(c,"NEXT GAME",x+w/2,y+h*.32,76,WHITE,face="Bebas Neue",bold=False),T(c,f"{s//60:02d}:{s%60:02d}",x+w/2,y+h*.50,124,LUCK2,face="Space Mono"),rrect(c,x+w*.12,y+h*.64,w*.76,110,55),fillstroke(c,mix(LUCK,WHITE,.18+.18*math.sin(t*6)),6),T(c,"BET $41,000",x+w/2,y+h*.64+74,50)),t=t)
 @shot("f10")
 def _(c,t,d): darkroom(c,t,"1B1A33",960,900,LUCK,.4); person(c,"dan26",960,1430,1.12,pose="phone",mood="worried",look=(0,.35),t=t,talk=t<d*.85)
 # ------------------------------------------------------------------------------------------------ g
