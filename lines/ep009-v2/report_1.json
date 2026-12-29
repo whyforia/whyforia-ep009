@@ -1,0 +1,212 @@
+[
+  {
+    "id": "a1",
+    "text": "The ball goes up. It hits the post. It drops the wrong way.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.0,
+        "words_heard": 1.0,
+        "heard": "The ball goes up, it hits the post, it drops the wrong way.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "Everyone at work has it. Everyone in the group chat has it. The ads run between every play.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Everyone at work has it. Everyone in the group chat has it. The ads run between every play.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "The jar is a big one, with a drawing taped on it. A house with a small blue door. They've been filling it for three years.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 7.0,
+        "words_heard": 1.0,
+        "heard": "The jar is a big one, with a drawing taped on it.  A house with a small blue door. They've been filling it for three years.",
+        "gen_s": 7.4
+      }
+    ]
+  },
+  {
+    "id": "c2b",
+    "text": "The app is always polite. It sends him confetti. It says, good luck, Dan! It never asks him how he is.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 6.6,
+        "words_heard": 1.0,
+        "heard": "The app is always polite. It sends him confetti. It says, good luck Dan. It never asks him how he is.",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "Sam stops calling in March. Dan notices in June.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "Sam stops calling in March. Dan notices in June.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "On the tenth day, his phone lights up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "On the tenth day, his phone lights up.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "He sells his guitar. Then the car. He tells Maya it needed too many repairs.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 0.933,
+        "heard": "He sells his guitar. Then the car. He tells Meyer it needed too many repairs.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "There is always a game on Sunday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "There is always a game on Sunday.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "It's enough for all of it. The jar. The car. The small blue door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.53,
+        "words_heard": 1.0,
+        "heard": "It's enough for all of it, the jar, the car, the small blue door.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "At ten to five, a tennis player he has never heard of misses a shot, somewhere he couldn't find on a map.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 0.909,
+        "heard": "At 10 to 5, a tennis player he has never heard of misses a shot, somewhere he couldn't find on a map.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "And for the first time, he hears it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 2.2,
+        "words_heard": 1.0,
+        "heard": "and for the first time he hears it.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "I didn't need the house. I needed you in the room.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.4,
+        "words_heard": 1.0,
+        "heard": "I didn't need the house. I needed you in the room.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "i6",
+    "text": "No score. No countdown. His hands don't know what to do.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "No score. No countdown. His hands don't know what to do.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "i13",
+    "text": "If this is you, or somebody you love, there are people who answer the phone tonight. It's free. The number is below.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 6.47,
+        "words_heard": 1.0,
+        "heard": "If this is you or somebody you love there are people who answer the phone tonight. It's free. The number is below",
+        "gen_s": 5.6
+      }
+    ]
+  }
+]
