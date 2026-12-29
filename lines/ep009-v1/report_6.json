@@ -1,0 +1,221 @@
+[
+  {
+    "id": "a6",
+    "text": "Because in two years, it will cost him his savings, his car, his best friend, and a small blue door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "Because in two years it will cost him his savings, his car, his best friend and a small blue door.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "What's this for?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 0.93,
+        "words_heard": 1.0,
+        "heard": "What's this for?",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "c0",
+    "text": "By December, he doesn't watch games anymore. He watches his phone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "By December, he doesn't watch games anymore.  He watches his phone.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "c6b",
+    "text": "You were standing right there, and you missed it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "You were standing right there, and you missed it.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "What Kyle doesn't say is how you become a VIP. You don't get there by winning.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.87,
+        "words_heard": 1.0,
+        "heard": "What Kyle doesn't say is how you become a VIP.  You don't get there by winning.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "e0",
+    "text": "The first time he borrows from the jar, he writes it down on a piece of paper. Three hundred. Back by Friday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 0.909,
+        "heard": "The first time he borrows from the jar he writes it down on a piece of paper 300 back by Friday",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "e6b",
+    "text": "He isn't even trying to win anymore. He just wants to get back to the place where he started.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "He isn't even trying to win anymore. He just wants to get back to the place where he started.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "It goes in.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "It goes in.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "g0",
+    "text": "At midnight, he has thirty thousand left.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.87,
+        "words_heard": 0.714,
+        "heard": "At midnight he has 30,000 left.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.714,
+        "heard": "At midnight, he has 30,000 left.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 2.87,
+        "words_heard": 0.714,
+        "heard": "At midnight, he has 30,000 left.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Where is it, Dan?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Where is it Dan? I was Anita Sells I",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 1.33,
+        "words_heard": 1.0,
+        "heard": "Where is it Dan?",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "h3b",
+    "text": "Dan had very good reasons. He had a spreadsheet.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Dan had very good reasons. He had a spreadsheet.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "i3",
+    "text": "His dad is quiet for a while.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "His dad is quiet for a while.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "i10",
+    "text": "It will take him three years to pay everybody back. Some of them more than money.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "It will take him three years to pay everybody back, some of them more than money.",
+        "gen_s": 4.5
+      }
+    ]
+  }
+]
