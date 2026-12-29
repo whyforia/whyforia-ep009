@@ -1,0 +1,237 @@
+[
+  {
+    "id": "a5",
+    "text": "Remember that word. Almost. It's the most expensive word he'll ever hear.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Remember that word, almost.  It's the most expensive word he'll ever hear.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "The first week, he wins sixty dollars. He buys Maya flowers.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.818,
+        "heard": "The first week he wins $60. He buys Maya flowers.",
+        "gen_s": 3.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.93,
+        "words_heard": 0.818,
+        "heard": "The first week he wins $60.  He buys Maya flowers.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.73,
+        "words_heard": 0.727,
+        "heard": "The first week he wins $60. He buys my flowers.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "text": "Somewhere in his brain, almost feels nearly the same as yes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Somewhere in his brain almost feels nearly the same as yes.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "It misses. By this much.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.8,
+        "heard": "It misses.  Buy this much.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "It misses, by this much.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "Kyle remembers his birthday. Kyle asks about his dad's back. Kyle sends him a jacket.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.8,
+        "words_heard": 1.0,
+        "heard": "Kyle remembers his birthday.  Kyle asks about his dad's back.  Kyle sends him a jacket.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "text": "Kyle sends a thumbs up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "Kyle sends a thumbs up.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "He isn't tired. He's down eleven thousand dollars, and there's a game in forty minutes.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.93,
+        "words_heard": 0.733,
+        "heard": "He isn't tired, he's down $11,000 and there's a game in 40 minutes.",
+        "gen_s": 3.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.733,
+        "heard": "He isn't tired. He's down $11,000 and there's a game in 40 minutes.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.8,
+        "words_heard": 0.733,
+        "heard": "He isn't tired.  He's down $11,000, and there's a game in 40 minutes.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "The ball goes up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.67,
+        "words_heard": 1.0,
+        "heard": "The ball goes up.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "text": "One more. And then I'm out. I swear, I'm out.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "One more and then I'm out. I swear I'm out",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "Maya is standing in the doorway. She isn't looking at him. She's looking at the jar.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "Maya is standing in the doorway. She isn't looking at him. She's looking at the jar.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "It was never about football. And it was never about being smart. Smart people have better reasons.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.27,
+        "words_heard": 1.0,
+        "heard": "It was never about football, and it was never about being smart.  Smart people have better reasons.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "i2",
+    "text": "He gives his dad his bank card, and the whole truth.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "He gives his dad his bank card, and the whole truth.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "i9",
+    "text": "Dan starts to laugh. Then he isn't laughing. His dad puts a hand on his back and leaves it there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "Dan starts to laugh then he isn't laughing his dad puts a hand on his back and leaves it there",
+        "gen_s": 4.2
+      }
+    ]
+  }
+]
