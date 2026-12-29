@@ -1,0 +1,245 @@
+[
+  {
+    "id": "a7",
+    "text": "And at no point, not even once, will it feel like losing.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "And at no point, not even once, will it feel like losing.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "For being right.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": false,
+        "dur_s": 13.73,
+        "words_heard": 1.0,
+        "heard": "for being right.",
+        "gen_s": 9.6
+      },
+      {
+        "seed": 131,
+        "ok": false,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "From being right  For being right",
+        "gen_s": 4.1
+      },
+      {
+        "seed": 231,
+        "ok": false,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "for being right  for being right",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "He used to have a team. Now he has a list of strangers he needs to catch a ball.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "He used to have a team. Now he has a list of strangers he needs to catch a ball.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "c6c",
+    "text": "Dan thinks he means the kick.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": false,
+        "dur_s": 1.87,
+        "words_heard": 0.833,
+        "heard": "Dan thinks he mains the kick.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 131,
+        "ok": false,
+        "dur_s": 2.4,
+        "words_heard": 0.833,
+        "heard": "Dung thinks he means the kick.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 231,
+        "ok": true,
+        "dur_s": 2.2,
+        "words_heard": 1.0,
+        "heard": "Dan thinks he means the kick.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "d4b",
+    "text": "Next to Dan's name, on Kyle's screen, there's a number. It's what Dan has lost. The bigger it gets, the nicer Kyle is.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 7.47,
+        "words_heard": 1.0,
+        "heard": "Next to Dan's name, on Kyle's screen, there's a number. It's what Dan has lost.  The bigger it gets, the nicer Kyle is.",
+        "gen_s": 6.8
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "The second time, he doesn't write it down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "The second time, he doesn't write it down.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "His dad calls about fishing on Sunday. Dan lets it ring.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "His dad calls about fishing on Sunday.  Dan lets it ring.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "Forty-one thousand dollars.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": false,
+        "dur_s": 2.07,
+        "words_heard": 0.0,
+        "heard": "$41,000.",
+        "gen_s": 3.0
+      },
+      {
+        "seed": 131,
+        "ok": false,
+        "dur_s": 1.87,
+        "words_heard": 0.0,
+        "heard": "$41,000.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 231,
+        "ok": false,
+        "dur_s": 1.73,
+        "words_heard": 0.0,
+        "heard": "$41,000.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "At two, he has twelve. He isn't choosing anymore. He's just pressing.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.87,
+        "words_heard": 0.917,
+        "heard": "At two, he has 12. He isn't choosing anymore, he's just pressing.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "For two years he has had an answer for everything.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "For two years he has had an answer for everything.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "Maya doesn't shout. She packs a bag, takes the drawing off the jar, and goes to her sister's.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "Maya doesn't shout. She packs a bag, takes the drawing off the jar, and goes to her sister's.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "i4",
+    "text": "Okay. Sunday. Six o'clock. Bring a coat.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 1.0,
+        "heard": "Okay, Sunday, six o'clock, bring a coat.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "i11",
+    "text": "One evening, there's a message from Maya. No words. Just a photo.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 1.0,
+        "heard": "One evening there's a message from Maya. No words. Just a photo.",
+        "gen_s": 4.8
+      }
+    ]
+  }
+]
