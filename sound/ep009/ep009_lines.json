@@ -1,0 +1,572 @@
+[
+ {
+  "id": "a0",
+  "text": "Sunday night. Dan is twenty-four, and he is one missed kick away from three hundred and forty dollars."
+ },
+ {
+  "id": "a1",
+  "text": "The ball goes up. It hits the post. It drops the wrong way."
+ },
+ {
+  "id": "a2",
+  "text": "Oh, bro! You almost had it!",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "a3",
+  "text": "I almost had it!",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "a4",
+  "text": "He lost ten dollars. He has never felt this alive."
+ },
+ {
+  "id": "a5",
+  "text": "Remember that word. Almost. It's the most expensive word he'll ever hear."
+ },
+ {
+  "id": "a6",
+  "text": "Because in two years, it will cost him his savings, his car, his best friend, and a small blue door."
+ },
+ {
+  "id": "a7",
+  "text": "And at no point, not even once, will it feel like losing."
+ },
+ {
+  "id": "b0",
+  "text": "It started with a free bet. Ten dollars, a gift, from an app called LuckyLine."
+ },
+ {
+  "id": "b1",
+  "text": "Everyone at work has it. Everyone in the group chat has it. The ads run between every play."
+ },
+ {
+  "id": "b2",
+  "text": "It's not gambling. I actually know football.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "b3",
+  "text": "And he does. That's the trap. He knows just enough to be sure."
+ },
+ {
+  "id": "b3b",
+  "text": "He can tell you who's injured, who's tired, and what the wind is doing in a city he's never been to."
+ },
+ {
+  "id": "b4",
+  "text": "The first week, he wins sixty dollars. He buys Maya flowers."
+ },
+ {
+  "id": "b5",
+  "text": "What's this for?",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "b6",
+  "text": "For being right.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "b7",
+  "text": "She laughs. She puts the flowers next to the jar."
+ },
+ {
+  "id": "b8",
+  "text": "The jar is a big one, with a drawing taped on it. A house with a small blue door. They've been filling it for three years."
+ },
+ {
+  "id": "b9",
+  "text": "The second week, he loses eighty. But look how. Four of his five picks came in. Four out of five."
+ },
+ {
+  "id": "b9b",
+  "text": "He looks at the one that missed for longer than he looks at Maya that night."
+ },
+ {
+  "id": "b10",
+  "text": "I almost had it.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "b11",
+  "text": "Somewhere in his brain, almost feels nearly the same as yes."
+ },
+ {
+  "id": "c0",
+  "text": "By December, he doesn't watch games anymore. He watches his phone."
+ },
+ {
+  "id": "c1",
+  "text": "He used to have a team. Now he has a list of strangers he needs to catch a ball."
+ },
+ {
+  "id": "c2",
+  "text": "He bets at lunch. He bets in the shower. He bets on Korean baseball at four in the morning."
+ },
+ {
+  "id": "c2b",
+  "text": "The app is always polite. It sends him confetti. It says, good luck, Dan! It never asks him how he is."
+ },
+ {
+  "id": "c3",
+  "text": "Dan. It's my wedding, man. Put the phone down.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "c4",
+  "text": "Two minutes. It's the last leg.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "c5",
+  "text": "Everybody stands up for the first dance. Dan stands up for a field goal."
+ },
+ {
+  "id": "c6",
+  "text": "It misses. By this much."
+ },
+ {
+  "id": "c6b",
+  "text": "You were standing right there, and you missed it.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "c6c",
+  "text": "Dan thinks he means the kick."
+ },
+ {
+  "id": "c7",
+  "text": "In the photos, he's the only one looking down."
+ },
+ {
+  "id": "c8",
+  "text": "Sam stops calling in March. Dan notices in June."
+ },
+ {
+  "id": "d0",
+  "text": "In February, a man named Kyle sends him a message."
+ },
+ {
+  "id": "d1",
+  "text": "Dan, my man! I'm your personal VIP host. Anything you need, day or night.",
+  "base": "Jett_en-energetic_M_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 2.0,
+   "identity.age": 0.5
+  },
+  "who": "KYLE"
+ },
+ {
+  "id": "d2",
+  "text": "Nobody ever called Dan a VIP before."
+ },
+ {
+  "id": "d3",
+  "text": "Kyle remembers his birthday. Kyle asks about his dad's back. Kyle sends him a jacket."
+ },
+ {
+  "id": "d4",
+  "text": "What Kyle doesn't say is how you become a VIP. You don't get there by winning."
+ },
+ {
+  "id": "d4b",
+  "text": "Next to Dan's name, on Kyle's screen, there's a number. It's what Dan has lost. The bigger it gets, the nicer Kyle is."
+ },
+ {
+  "id": "d5",
+  "text": "Dan tries to stop once. For nine days he doesn't open the app."
+ },
+ {
+  "id": "d6",
+  "text": "On the tenth day, his phone lights up."
+ },
+ {
+  "id": "d7",
+  "text": "We miss you, buddy! Two hundred in free play, just for you. Expires tonight.",
+  "base": "Jett_en-energetic_M_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 2.0,
+   "identity.age": 0.5
+  },
+  "who": "KYLE"
+ },
+ {
+  "id": "d8",
+  "text": "He looks at it for a long time."
+ },
+ {
+  "id": "d9",
+  "text": "He almost doesn't press it."
+ },
+ {
+  "id": "d10",
+  "text": "Kyle sends a thumbs up."
+ },
+ {
+  "id": "e0",
+  "text": "The first time he borrows from the jar, he writes it down on a piece of paper. Three hundred. Back by Friday."
+ },
+ {
+  "id": "e1",
+  "text": "The second time, he doesn't write it down."
+ },
+ {
+  "id": "e2",
+  "text": "By spring, the jar is full of receipts and air. He turns the drawing to the front, so nobody can see inside."
+ },
+ {
+  "id": "e3",
+  "text": "He sells his guitar. Then the car. He tells Maya it needed too many repairs."
+ },
+ {
+  "id": "e3b",
+  "text": "The first loan takes four minutes. The second loan is to pay the first one."
+ },
+ {
+  "id": "e4",
+  "text": "You okay? You've been far away lately.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "e5",
+  "text": "Just tired. Work's crazy.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "e6",
+  "text": "He isn't tired. He's down eleven thousand dollars, and there's a game in forty minutes."
+ },
+ {
+  "id": "e6b",
+  "text": "He isn't even trying to win anymore. He just wants to get back to the place where he started."
+ },
+ {
+  "id": "e7",
+  "text": "His dad calls about fishing on Sunday. Dan lets it ring."
+ },
+ {
+  "id": "e8",
+  "text": "Hey, it's Dad. No reason. Just wanted to hear your voice.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.5,
+   "delivery.tempo": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAD"
+ },
+ {
+  "id": "e9",
+  "text": "There is always a game on Sunday."
+ },
+ {
+  "id": "f0",
+  "text": "Then, on a Thursday in October, everything goes right."
+ },
+ {
+  "id": "f1",
+  "text": "One pick. Two. Three. Four. Five. Six."
+ },
+ {
+  "id": "f2",
+  "text": "The seventh is a kick. Fifty-one yards. The same post that started it all."
+ },
+ {
+  "id": "f3",
+  "text": "The ball goes up."
+ },
+ {
+  "id": "f4",
+  "text": "It goes in."
+ },
+ {
+  "id": "f5",
+  "text": "Forty-one thousand dollars."
+ },
+ {
+  "id": "f6",
+  "text": "Dan falls on his knees in the kitchen. He laughs so hard that no sound comes out."
+ },
+ {
+  "id": "f7",
+  "text": "It's enough for all of it. The jar. The car. The small blue door."
+ },
+ {
+  "id": "f7b",
+  "text": "He can see it. He'll paint the door himself. He'll call Sam. He'll buy back the car, and drive to the lake, and tell his dad everything."
+ },
+ {
+  "id": "f8",
+  "text": "All he has to do is press one button. Withdraw."
+ },
+ {
+  "id": "f9",
+  "text": "The app says it can take a few days. The next game starts in nine minutes."
+ },
+ {
+  "id": "f10",
+  "text": "One more. And then I'm out. I swear, I'm out.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "g0",
+  "text": "At midnight, he has thirty thousand left."
+ },
+ {
+  "id": "g1",
+  "text": "At two, he has twelve. He isn't choosing anymore. He's just pressing."
+ },
+ {
+  "id": "g1b",
+  "text": "The app doesn't slow down. It doesn't ask if he's sure. It says, good luck, Dan!"
+ },
+ {
+  "id": "g2",
+  "text": "At ten to five, a tennis player he has never heard of misses a shot, somewhere he couldn't find on a map."
+ },
+ {
+  "id": "g3",
+  "text": "Zero."
+ },
+ {
+  "id": "g3b",
+  "text": "He refreshes the page. He refreshes it again. As if the money might have just stepped out for a minute."
+ },
+ {
+  "id": "g4",
+  "text": "The sun comes up over the kitchen, like it's any other day."
+ },
+ {
+  "id": "g5",
+  "text": "Maya is standing in the doorway. She isn't looking at him. She's looking at the jar."
+ },
+ {
+  "id": "g6",
+  "text": "Where is it, Dan?",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "g7",
+  "text": "For two years he has had an answer for everything."
+ },
+ {
+  "id": "g8",
+  "text": "I almost had it.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "g9",
+  "text": "And for the first time, he hears it."
+ },
+ {
+  "id": "h0",
+  "text": "Here is what the app always knew. A near miss lights up some of the same places in your brain as a win. You lose, and you want to go again."
+ },
+ {
+  "id": "h1",
+  "text": "So a bet with seven legs is not a bet. It's a machine for making almosts."
+ },
+ {
+  "id": "h2",
+  "text": "People who keep winning often get limited. People who keep losing get a Kyle."
+ },
+ {
+  "id": "h3",
+  "text": "It was never about football. And it was never about being smart. Smart people have better reasons."
+ },
+ {
+  "id": "h3b",
+  "text": "Dan had very good reasons. He had a spreadsheet."
+ },
+ {
+  "id": "h4",
+  "text": "Maya doesn't shout. She packs a bag, takes the drawing off the jar, and goes to her sister's."
+ },
+ {
+  "id": "h5",
+  "text": "At the door, she stops."
+ },
+ {
+  "id": "h6",
+  "text": "I didn't need the house. I needed you in the room.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "i0",
+  "text": "Dan does three things that week. They take four minutes. They're the hardest four minutes of his life."
+ },
+ {
+  "id": "i1",
+  "text": "He locks himself out of every app. There's a button for that too. It's very small."
+ },
+ {
+  "id": "i1b",
+  "text": "Kyle writes one more time. Then he never writes again."
+ },
+ {
+  "id": "i2",
+  "text": "He gives his dad his bank card, and the whole truth."
+ },
+ {
+  "id": "i3",
+  "text": "His dad is quiet for a while."
+ },
+ {
+  "id": "i4",
+  "text": "Okay. Sunday. Six o'clock. Bring a coat.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.5,
+   "delivery.tempo": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAD"
+ },
+ {
+  "id": "i5",
+  "text": "The lake is flat and grey. Nothing happens for three hours."
+ },
+ {
+  "id": "i6",
+  "text": "No score. No countdown. His hands don't know what to do."
+ },
+ {
+  "id": "i6b",
+  "text": "In his pocket, the phone is quiet. He keeps reaching for it anyway, like a missing tooth."
+ },
+ {
+  "id": "i7",
+  "text": "Then the line moves. He pulls. The fish is there, and then it isn't."
+ },
+ {
+  "id": "i8",
+  "text": "Oh! You almost had it!",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.5,
+   "delivery.tempo": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAD"
+ },
+ {
+  "id": "i9",
+  "text": "Dan starts to laugh. Then he isn't laughing. His dad puts a hand on his back and leaves it there."
+ },
+ {
+  "id": "i10",
+  "text": "It will take him three years to pay everybody back. Some of them more than money."
+ },
+ {
+  "id": "i11",
+  "text": "One evening, there's a message from Maya. No words. Just a photo."
+ },
+ {
+  "id": "i12",
+  "text": "The drawing, on a new jar. And next to it, one coin."
+ },
+ {
+  "id": "i13",
+  "text": "If this is you, or somebody you love, there are people who answer the phone tonight. It's free. The number is below."
+ },
+ {
+  "id": "i14",
+  "text": "You don't have to win it back. You just have to stop almost."
+ }
+]
