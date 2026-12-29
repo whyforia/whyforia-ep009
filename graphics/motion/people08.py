@@ -676,6 +676,8 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
         hands[pose] = ((-90, top + 290), (90, top + 290))          # both hands under the carrier
     elif base == "test":                                         # holding something small in both hands
         hands[pose] = ((-60, top + 200), (60, top + 200))
+    elif base == "hold":                                         # both hands closed on one object (drawn by the scene)
+        hands[pose] = ((-60, top + 200), (60, top + 200))
     elif base == "clap":
         hands[pose] = ((-22 * (0.8 if kid else 1), top + 150 * (0.75 if kid else 1)),
                        (22 * (0.8 if kid else 1), top + 150 * (0.75 if kid else 1)))
