@@ -1,0 +1,229 @@
+[
+  {
+    "id": "a4",
+    "text": "He lost ten dollars. He has never felt this alive.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.6,
+        "words_heard": 1.0,
+        "heard": "He lost ten dollars. He has never felt this alive.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "b3b",
+    "text": "He can tell you who's injured, who's tired, and what the wind is doing in a city he's never been to.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.87,
+        "words_heard": 1.0,
+        "heard": "He can tell you who's injured, who's tired, and what the wind is doing in a city he's never been to.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "text": "I almost had it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "I almost had it.  I almost had it.",
+        "gen_s": 4.1
+      },
+      {
+        "seed": 131,
+        "ok": false,
+        "dur_s": 12.73,
+        "words_heard": 1.0,
+        "heard": "I almost had it.",
+        "gen_s": 9.3
+      },
+      {
+        "seed": 231,
+        "ok": true,
+        "dur_s": 3.07,
+        "words_heard": 1.0,
+        "heard": "I almost had it.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "Everybody stands up for the first dance. Dan stands up for a field goal.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Everybody stands up for the first dance, Dan stands up for a field goal.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "Nobody ever called Dan a VIP before.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 0.857,
+        "heard": "Nobody ever called down a VIP before.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "d9",
+    "text": "He almost doesn't press it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "He almost doesn't press it.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "Just tired. Work's crazy.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.75,
+        "heard": "Just tired. Works crazy.",
+        "gen_s": 3.1
+      },
+      {
+        "seed": 131,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 0.75,
+        "heard": "Just tired works crazy",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 231,
+        "ok": false,
+        "dur_s": 2.67,
+        "words_heard": 0.75,
+        "heard": "Just tired, works crazy.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "The seventh is a kick. Fifty-one yards. The same post that started it all.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 0.867,
+        "heard": "The seventh is a kick, 51 yards, the same post that started it all.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "text": "The app says it can take a few days. The next game starts in nine minutes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "The app says it can take a few days.  The next game starts in nine minutes.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "The sun comes up over the kitchen, like it's any other day.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.33,
+        "words_heard": 1.0,
+        "heard": "The sun comes up over the kitchen, like it's any other day.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "People who keep winning often get limited. People who keep losing get a Kyle.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "People who keep winning often get limited people who keep losing get a Kyle",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "i1b",
+    "text": "Kyle writes one more time. Then he never writes again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Kyle writes one more time, then he never writes again.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "i8",
+    "text": "Oh! You almost had it!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 31,
+        "ok": true,
+        "dur_s": 3.07,
+        "words_heard": 1.0,
+        "heard": "Oh, you almost had it.",
+        "gen_s": 3.3
+      }
+    ]
+  }
+]
