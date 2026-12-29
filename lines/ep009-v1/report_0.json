@@ -1,0 +1,236 @@
+[
+  {
+    "id": "a0",
+    "text": "Sunday night. Dan is twenty-four, and he is one missed kick away from three hundred and forty dollars.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.4,
+        "words_heard": 0.895,
+        "heard": "Sunday night Dan is 24 and he is one missed kick away from three hundred and forty dollars",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b0",
+    "text": "It started with a free bet. Ten dollars, a gift, from an app called LuckyLine.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.8,
+        "heard": "It started with a free bet $10 a gift from an app called lucky line",
+        "gen_s": 2.7
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 5.6,
+        "words_heard": 0.867,
+        "heard": "It started with a free bet, $10, a gift from an app called Luckyline.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "She laughs. She puts the flowers next to the jar.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "She laughs. She puts the flowers next to the jar.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "He bets at lunch. He bets in the shower. He bets on Korean baseball at four in the morning.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "He bets at lunch, he bets in the shower.  He bets on Korean baseball at four in the morning.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "In the photos, he's the only one looking down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "In the photos, he's the only one looking down.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "Dan tries to stop once. For nine days he doesn't open the app.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Dan tries to stop once. For nine days he doesn't open the app.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "text": "By spring, the jar is full of receipts and air. He turns the drawing to the front, so nobody can see inside.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "By spring, the jar is full of receipts and air.  He turns the drawing to the front, so nobody can see inside.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "Hey, it's Dad. No reason. Just wanted to hear your voice.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "Hey, it's Dad. No reason. Just wanted to hear your voice.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "Dan falls on his knees in the kitchen. He laughs so hard that no sound comes out.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "Dan falls on his knees in the kitchen.  He laughs so hard that no sound comes out.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "g1b",
+    "text": "The app doesn't slow down. It doesn't ask if he's sure. It says, good luck, Dan!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "The app doesn't slow down. It doesn't ask if he's sure. It says, good luck, Dan.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "I almost had it.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 7.13,
+        "words_heard": 1.0,
+        "heard": "I almost had it.  I almost had it.",
+        "gen_s": 3.7
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 27.73,
+        "words_heard": 1.0,
+        "heard": "Which is my pristine? I almost had it. I tie. Almost had it.  I almost had it. I almost had it.  I almost had it.",
+        "gen_s": 11.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 7.8,
+        "words_heard": 1.0,
+        "heard": "I almost had it.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "At the door, she stops.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "At the door she stops.",
+        "gen_s": 1.8
+      }
+    ]
+  },
+  {
+    "id": "i5",
+    "text": "The lake is flat and grey. Nothing happens for three hours.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "The lake is flat and grey. Nothing happens for three hours.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "i12",
+    "text": "The drawing, on a new jar. And next to it, one coin.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "The drawing on a new jar, and next to it one coin.",
+        "gen_s": 2.6
+      }
+    ]
+  }
+]
