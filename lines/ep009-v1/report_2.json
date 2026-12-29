@@ -1,0 +1,244 @@
+[
+  {
+    "id": "a2",
+    "text": "Oh, bro! You almost had it!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Oh, bro, you almost had it",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "It's not gambling. I actually know football.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "It's not gambling. I actually know football.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "The second week, he loses eighty. But look how. Four of his five picks came in. Four out of five.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.75,
+        "heard": "The second week he loses 80, but look how, 4 of his 5 picks came in, 4 out of 5.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.07,
+        "words_heard": 0.75,
+        "heard": "The second week he loses 80. But look how, 4 of his 5 picks came in, 4 out of 5.",
+        "gen_s": 5.4
+      },
+      {
+        "seed": 211,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 0.95,
+        "heard": "The second week he loses 80 but look how four of his five picks came in four out of five",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "Dan. It's my wedding, man. Put the phone down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.4,
+        "words_heard": 1.0,
+        "heard": "Dan, it's my wedding, man.  Put the phone down.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "d0",
+    "text": "In February, a man named Kyle sends him a message.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "In February, a man named Kyle sends him a message.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "text": "We miss you, buddy! Two hundred in free play, just for you. Expires tonight.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 0.857,
+        "heard": "We miss you, buddy. 200 in free play, just for you. Expires tonight.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "e3b",
+    "text": "The first loan takes four minutes. The second loan is to pay the first one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "The first loan takes four minutes. The second loan is to pay the first one.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "Then, on a Thursday in October, everything goes right.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Then, on a Thursday in October, everything goes right.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "f7b",
+    "text": "He can see it. He'll paint the door himself. He'll call Sam. He'll buy back the car, and drive to the lake, and tell his dad everything.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.53,
+        "words_heard": 1.0,
+        "heard": "He can see it. He'll paint the door himself. He'll call Sam. He'll buy back the car and drive to the lake and tell his dad everything.",
+        "gen_s": 6.3
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "Zero.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 1.2,
+        "words_heard": 0.0,
+        "heard": "0",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 1.73,
+        "words_heard": 0.0,
+        "heard": "0",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.47,
+        "words_heard": 0.0,
+        "heard": "0.  I'm Tiritu, cleft to stick with you.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "h0",
+    "text": "Here is what the app always knew. A near miss lights up some of the same places in your brain as a win. You lose, and you want to go again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 8.33,
+        "words_heard": 1.0,
+        "heard": "Here is what the app always knew.  A near miss lights up some of the same places in your brain as a win.  You lose, and you want to go again.",
+        "gen_s": 6.8
+      }
+    ]
+  },
+  {
+    "id": "i0",
+    "text": "Dan does three things that week. They take four minutes. They're the hardest four minutes of his life.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Dan does three things that week. They take four minutes. They're the hardest four minutes of his life",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "i6b",
+    "text": "In his pocket, the phone is quiet. He keeps reaching for it anyway, like a missing tooth.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "In his pocket the phone is quiet. He keeps reaching for it anyway like a missing tooth",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "i14",
+    "text": "You don't have to win it back. You just have to stop almost.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "You don't have to win it back.  You just have to stop almost.",
+        "gen_s": 4.0
+      }
+    ]
+  }
+]
