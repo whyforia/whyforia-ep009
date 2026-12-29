@@ -1,0 +1,213 @@
+[
+  {
+    "id": "a3",
+    "text": "I almost had it!",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "I almost had it.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 1.0,
+        "heard": "I almost had it I'm mad",
+        "gen_s": 6.7
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 29.4,
+        "words_heard": 1.0,
+        "heard": "I almost had it.",
+        "gen_s": 20.7
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "And he does. That's the trap. He knows just enough to be sure.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "And he does. That's the trap. He knows just enough to be sure.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "b9b",
+    "text": "He looks at the one that missed for longer than he looks at Maya that night.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "He looks at the one that missed for longer than he looks at Maya that night.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "Two minutes. It's the last leg.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Two minutes, it's the last leg.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "Dan, my man! I'm your personal VIP host. Anything you need, day or night.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "Dan, my man, I'm your personal VIP host. Anything you need, day or night.",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "He looks at it for a long time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "He looks at it for a long time.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "You okay? You've been far away lately.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "You okay? You've been far away lately.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "One pick. Two. Three. Four. Five. Six.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "One pick, two, three, four, five, six.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "All he has to do is press one button. Withdraw.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "All he has to do is press one button. Withdraw.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "g3b",
+    "text": "He refreshes the page. He refreshes it again. As if the money might have just stepped out for a minute.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "He refreshes the page, he refreshes it again, as if the money might have just stepped out for a minute.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "So a bet with seven legs is not a bet. It's a machine for making almosts.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.938,
+        "heard": "So a bet with seven legs is not a bet. It's a machine for making almost.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "i1",
+    "text": "He locks himself out of every app. There's a button for that too. It's very small.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "He locks himself out of every app. There's a button for that too. It's very small",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "i7",
+    "text": "Then the line moves. He pulls. The fish is there, and then it isn't.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "Then the line moves. He pulls. The fish is there, and then it isn't.",
+        "gen_s": 4.8
+      }
+    ]
+  }
+]
