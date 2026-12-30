@@ -21,6 +21,7 @@ def _num(w):
 YEAR = r"\btwenty ((?:twenty|thirty|forty|fifty|sixty|seventy|eighty)(?:-(?:one|two|three|four|five|six|seven|eight|nine))?)\b"
 AGE = r"\b((?:twenty|thirty|forty|fifty|sixty|seventy|eighty)(?:-(?:one|two|three|four|five|six|seven|eight|nine))?)\b"
 WRITE = [
+    (r"\bthree hundred and forty dollars\b", "$340"), (r"\bforty-one thousand dollars\b", "$41,000"), (r"\beleven thousand dollars\b", "$11,000"), (r"\bten dollars\b", "$10"), (r"\bsixty dollars\b", "$60"), (r"\bfifty-one yards\b", "51 yards"),
     (r"\btwo thousand and six\b", "2006"),
     (YEAR, lambda m: str(2000 + _num(m.group(1)))),
     (r"\bthree point six hours\b", "3.6 hours"), (r"\bthirteen minutes\b", "13 minutes"),
