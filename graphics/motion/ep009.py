@@ -124,7 +124,7 @@ def check(p, tl):
     used = set()
     for x0, x1, lid, k, r in p:
         used.add((lid, k))
-        if x1 - x0 > 5.0 + 1e-6:
+        if lid != "end" and x1 - x0 > 5.0 + 1e-6:   # the end screen (YouTube cards) stays
             errs.append(f"{lid}/{k}: {x1 - x0:.2f} s > 5 s")
         if x1 - x0 < MIN - 1e-6:
             errs.append(f"{lid}/{k}: {x1 - x0:.2f} s flash")
