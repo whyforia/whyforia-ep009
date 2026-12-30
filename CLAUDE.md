@@ -3,3 +3,5 @@ Regulile generale: `whyforia-core/CLAUDE.md`. Subiectul a fost ales de Claude, l
 Publicarea și titlul final: proprietarul.
 
 Stadiu (30 dec, 04:20): filmul e gata (Release `ep009-render-3`, 8:39), miniaturi `thumbnails/ep009/`, pachet `episodes/publish/009-youtube.md`. Nepublicat.
+
+**4K (30 dec, 12:00):** Release `ep009-render-4` (`whyforia_ep009_scale2.mp4`), verificat; acesta se urcă pe YouTube.
