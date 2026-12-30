@@ -1,0 +1,1864 @@
+[
+ {
+  "id": "a0",
+  "text": "Sunday night. Dan is twenty-four, and he is one missed kick away from three hundred and forty dollars.",
+  "dur": 5.93,
+  "both_missed": [
+   "dollars"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "sunday night dan is twenty four and he is one missed kick away from three hundred and forty",
+   "medium.en": "sunday night dan is twenty four and he is one missed kick away from three hundred and forty"
+  },
+  "ok": false
+ },
+ {
+  "id": "a1",
+  "text": "The ball goes up. It hits the post. It drops the wrong way.",
+  "dur": 4.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "the ball goes up it hits the post it drops the wrong way",
+   "medium.en": "the ball goes up it hits the post it drops the wrong way"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "Oh, bro! You almost had it!",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": true,
+  "wps": 1.27,
+  "heard": {
+   "large-v3": "oh bro you almost had it",
+   "medium.en": "oh bro you almost had it"
+  },
+  "ok": false
+ },
+ {
+  "id": "a3",
+  "text": "I almost had it!",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.33,
+  "heard": {
+   "large-v3": "i almost had it",
+   "medium.en": "i almost had it"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "He lost ten dollars. He has never felt this alive.",
+  "dur": 3.6,
+  "both_missed": [
+   "dollars"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "he lost ten he has never felt this alive",
+   "medium.en": "he lost ten he has never felt this alive"
+  },
+  "ok": false
+ },
+ {
+  "id": "a5",
+  "text": "Remember that word. Almost. It's the most expensive word he'll ever hear.",
+  "dur": 4.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.24,
+  "tail_cut": false,
+  "wps": 2.57,
+  "heard": {
+   "large-v3": "remember that word almost it's the most expensive word he'll ever hear",
+   "medium.en": "remember that word almost it's the most expensive word he'll ever hear"
+  },
+  "ok": false
+ },
+ {
+  "id": "a6",
+  "text": "Because in two years, it will cost him his savings, his car, his best friend, and a small blue door.",
+  "dur": 6.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "because in two years it will cost him his savings his car his best friend and a small blue door",
+   "medium.en": "because in two years it will cost him his savings his car his best friend and a small blue door"
+  },
+  "ok": true
+ },
+ {
+  "id": "a7",
+  "text": "And at no point, not even once, will it feel like losing.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "and at no point not even once will it feel like losing",
+   "medium.en": "and at no point not even once will it feel like losing"
+  },
+  "ok": false
+ },
+ {
+  "id": "b0",
+  "text": "It started with a free bet. Ten dollars, a gift, from an app called LuckyLine.",
+  "dur": 4.73,
+  "both_missed": [
+   "dollars"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "it started with a free bet ten a gift from an app called luckyline",
+   "medium.en": "it started with a free bet ten a gift from an app called luckyline"
+  },
+  "ok": false
+ },
+ {
+  "id": "b1",
+  "text": "Everyone at work has it. Everyone in the group chat has it. The ads run between every play.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "everyone at work has it everyone in the group chat has it the ads run between every play",
+   "medium.en": "everyone at work has it everyone in the group chat has it the ads run between every play"
+  },
+  "ok": true
+ },
+ {
+  "id": "b10",
+  "text": "I almost had it.",
+  "dur": 3.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.3,
+  "heard": {
+   "large-v3": "i almost had it",
+   "medium.en": "i almost had it"
+  },
+  "ok": true
+ },
+ {
+  "id": "b11",
+  "text": "Somewhere in his brain, almost feels nearly the same as yes.",
+  "dur": 3.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.06,
+  "heard": {
+   "large-v3": "somewhere in his brain almost feels nearly the same as yes",
+   "medium.en": "somewhere in his brain almost feels nearly the same as yes"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "It's not gambling. I actually know football.",
+  "dur": 5.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.06,
+  "tail_cut": false,
+  "wps": 1.4,
+  "heard": {
+   "large-v3": "it's not gambling i actually know football",
+   "medium.en": "it's not gambling i actually know football"
+  },
+  "ok": false
+ },
+ {
+  "id": "b3",
+  "text": "And he does. That's the trap. He knows just enough to be sure.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.15,
+  "heard": {
+   "large-v3": "and he does that's the trap he knows just enough to be sure",
+   "medium.en": "and he does that's the trap he knows just enough to be sure"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3b",
+  "text": "He can tell you who's injured, who's tired, and what the wind is doing in a city he's never been to.",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 4.31,
+  "heard": {
+   "large-v3": "he can tell you who's injured who's tired and what the wind is doing in a city he's never been to",
+   "medium.en": "he can tell you who's injured who's tired and what the wind is doing in a city he's never been to"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "The first week, he wins sixty dollars. He buys Maya flowers.",
+  "dur": 4.13,
+  "both_missed": [
+   "dollars"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.66,
+  "heard": {
+   "large-v3": "the first week he wins sixty he buys maya flowers",
+   "medium.en": "the first week he wins sixty he buys maya flowers"
+  },
+  "ok": false
+ },
+ {
+  "id": "b5",
+  "text": "What's this for?",
+  "dur": 1.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 1.8,
+  "heard": {
+   "large-v3": "what's this for",
+   "medium.en": "what's this for"
+  },
+  "ok": false
+ },
+ {
+  "id": "b6",
+  "text": "For being right.",
+  "dur": 13.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 0.22,
+  "heard": {
+   "large-v3": "for being right",
+   "medium.en": "for being right"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "text": "She laughs. She puts the flowers next to the jar.",
+  "dur": 3.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "she laughs she puts the flowers next to the jar",
+   "medium.en": "she laughs she puts the flowers next to the jar"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "The jar is a big one, with a drawing taped on it. A house with a small blue door. They've been filling it for three years.",
+  "dur": 7.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.71,
+  "heard": {
+   "large-v3": "the jar is a big one with a drawing taped on it a house with a small blue door they've been filling it for three years",
+   "medium.en": "the jar is a big one with a drawing taped on it a house with a small blue door they've been filling it for three years"
+  },
+  "ok": true
+ },
+ {
+  "id": "b9",
+  "text": "The second week, he loses eighty. But look how. Four of his five picks came in. Four out of five.",
+  "dur": 6.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.96,
+  "tail_cut": false,
+  "wps": 3.03,
+  "heard": {
+   "large-v3": "the second week he loses eighty but look how four of his five picks came in four out of five",
+   "medium.en": "the second week he loses eighty but look how four of his five picks came in four out of five"
+  },
+  "ok": true
+ },
+ {
+  "id": "b9b",
+  "text": "He looks at the one that missed for longer than he looks at Maya that night.",
+  "dur": 3.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.44,
+  "heard": {
+   "large-v3": "he looks at the one that missed for longer than he looks at maya that night",
+   "medium.en": "he looks at the one that missed for longer than he looks at maya that night"
+  },
+  "ok": true
+ },
+ {
+  "id": "c0",
+  "text": "By December, he doesn't watch games anymore. He watches his phone.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "by december he doesn't watch games anymore he watches his phone",
+   "medium.en": "by december he doesn't watch games anymore he watches his phone"
+  },
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "text": "He used to have a team. Now he has a list of strangers he needs to catch a ball.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.65,
+  "heard": {
+   "large-v3": "he used to have a team now he has a list of strangers he needs to catch a ball",
+   "medium.en": "he used to have a team now he has a list of strangers he needs to catch a ball"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "He bets at lunch. He bets in the shower. He bets on Korean baseball at four in the morning.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.14,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "he bets at lunch he bets in the shower he bets on korean baseball at four in the morning",
+   "medium.en": "he bets at lunch he bets in the shower he bets on korean baseball at four in the morning"
+  },
+  "ok": false
+ },
+ {
+  "id": "c2b",
+  "text": "The app is always polite. It sends him confetti. It says, good luck, Dan! It never asks him how he is.",
+  "dur": 6.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "the app is always polite it sends him confetti it says good luck dan it never asks him how he is",
+   "medium.en": "the app is always polite it sends him confetti it says good luck dan it never asks him how he is"
+  },
+  "ok": true
+ },
+ {
+  "id": "c3",
+  "text": "Dan. It's my wedding, man. Put the phone down.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.18,
+  "heard": {
+   "large-v3": "dan it's my wedding man put the phone down",
+   "medium.en": "dan it's my wedding man put the phone down"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "Two minutes. It's the last leg.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.44,
+  "tail_cut": false,
+  "wps": 1.55,
+  "heard": {
+   "large-v3": "two minutes it's the last leg",
+   "medium.en": "two minutes it's the last leg"
+  },
+  "ok": false
+ },
+ {
+  "id": "c5",
+  "text": "Everybody stands up for the first dance. Dan stands up for a field goal.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "everybody stands up for the first dance dan stands up for a field goal",
+   "medium.en": "everybody stands up for the first dance dan stands up for a field goal"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "It misses. By this much.",
+  "dur": 2.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.27,
+  "heard": {
+   "large-v3": "it misses by this much",
+   "medium.en": "it misses by this much"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6b",
+  "text": "You were standing right there, and you missed it.",
+  "dur": 3.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 2.65,
+  "heard": {
+   "large-v3": "you were standing right there and you missed it",
+   "medium.en": "you were standing right there and you missed it"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6c",
+  "text": "Dan thinks he means the kick.",
+  "dur": 2.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "dan thinks he means the kick",
+   "medium.en": "dan thinks he means the kick"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "In the photos, he's the only one looking down.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.07,
+  "heard": {
+   "large-v3": "in the photos he's the only one looking down",
+   "medium.en": "in the photos he's the only one looking down"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "Sam stops calling in March. Dan notices in June.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.18,
+  "heard": {
+   "large-v3": "sam stops calling in march dan notices in june",
+   "medium.en": "sam stops calling in march dan notices in june"
+  },
+  "ok": true
+ },
+ {
+  "id": "d0",
+  "text": "In February, a man named Kyle sends him a message.",
+  "dur": 3.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "in february a man named kyle sends him a message",
+   "medium.en": "in february a man named kyle sends him a message"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "Dan, my man! I'm your personal VIP host. Anything you need, day or night.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 2.66,
+  "heard": {
+   "large-v3": "dan my man i'm your personal vip host anything you need day or night",
+   "medium.en": "dan my man i'm your personal vip host anything you need day or night"
+  },
+  "ok": true
+ },
+ {
+  "id": "d10",
+  "text": "Kyle sends a thumbs up.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.42,
+  "heard": {
+   "large-v3": "kyle sends a thumbs up",
+   "medium.en": "kyle sends a thumbs up"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "Nobody ever called Dan a VIP before.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "nobody ever called dan a vip before",
+   "medium.en": "nobody ever called dan a vip before"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "Kyle remembers his birthday. Kyle asks about his dad's back. Kyle sends him a jacket.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.65,
+  "heard": {
+   "large-v3": "kyle remembers his birthday kyle asks about his dad's back kyle sends him a jacket",
+   "medium.en": "kyle remembers his birthday kyle asks about his dad's back kyle sends him a jacket"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "What Kyle doesn't say is how you become a VIP. You don't get there by winning.",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.32,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "what kyle doesn't say is how you become a vip you don't get there by winning",
+   "medium.en": "what kyle doesn't say is how you become a vip you don't get there by winning"
+  },
+  "ok": false
+ },
+ {
+  "id": "d4b",
+  "text": "Next to Dan's name, on Kyle's screen, there's a number. It's what Dan has lost. The bigger it gets, the nicer Kyle is.",
+  "dur": 7.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.92,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "next to dan's name on kyle's screen there's a number it's what dan has lost the bigger it gets the nicer kyle is",
+   "medium.en": "next to dan's name on kyle's screen there's a number it's what dan has lost the bigger it gets the nicer kyle is"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "Dan tries to stop once. For nine days he doesn't open the app.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "dan tries to stop once for nine days he doesn't open the app",
+   "medium.en": "dan tries to stop once for nine days he doesn't open the app"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "On the tenth day, his phone lights up.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "on the tenth day his phone lights up",
+   "medium.en": "on the tenth day his phone lights up"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7",
+  "text": "We miss you, buddy! Two hundred in free play, just for you. Expires tonight.",
+  "dur": 5.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.8,
+  "heard": {
+   "large-v3": "we miss you buddy two hundred in free play just for you expires tonight",
+   "medium.en": "we miss you buddy two hundred in free play just for you expires tonight"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "He looks at it for a long time.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.15,
+  "heard": {
+   "large-v3": "he looks at it for a long time",
+   "medium.en": "he looks at it for a long time"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9",
+  "text": "He almost doesn't press it.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.59,
+  "heard": {
+   "large-v3": "he almost doesn't press it",
+   "medium.en": "he almost doesn't press it"
+  },
+  "ok": true
+ },
+ {
+  "id": "e0",
+  "text": "The first time he borrows from the jar, he writes it down on a piece of paper. Three hundred. Back by Friday.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.16,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "the first time he borrows from the jar he writes it down on a piece of paper three hundred back by friday",
+   "medium.en": "the first time he borrows from the jar he writes it down on a piece of paper three hundred back by friday"
+  },
+  "ok": false
+ },
+ {
+  "id": "e1",
+  "text": "The second time, he doesn't write it down.",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "the second time he doesn't write it down",
+   "medium.en": "the second time he doesn't write it down"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "By spring, the jar is full of receipts and air. He turns the drawing to the front, so nobody can see inside.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "by spring the jar is full of receipts and air he turns the drawing to the front so nobody can see inside",
+   "medium.en": "by spring the jar is full of receipts and air he turns the drawing to the front so nobody can see inside"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "He sells his guitar. Then the car. He tells Maya it needed too many repairs.",
+  "dur": 5.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "he sells his guitar then the car he tells maya it needed too many repairs",
+   "medium.en": "he sells his guitar then the car he tells maya it needed too many repairs"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3b",
+  "text": "The first loan takes four minutes. The second loan is to pay the first one.",
+  "dur": 4.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "the first loan takes four minutes the second loan is to pay the first one",
+   "medium.en": "the first loan takes four minutes the second loan is to pay the first one"
+  },
+  "ok": true
+ },
+ {
+  "id": "e4",
+  "text": "You okay? You've been far away lately.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "you okay you've been far away lately",
+   "medium.en": "you okay you've been far away lately"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "Just tired. Work's crazy.",
+  "dur": 2.73,
+  "both_missed": [
+   "work's"
+  ],
+  "extra_both": [
+   "works"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 1.47,
+  "heard": {
+   "large-v3": "just tired works crazy",
+   "medium.en": "just tired works crazy"
+  },
+  "ok": false
+ },
+ {
+  "id": "e6",
+  "text": "He isn't tired. He's down eleven thousand dollars, and there's a game in forty minutes.",
+  "dur": 4.87,
+  "both_missed": [
+   "thousand",
+   "dollars"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "he isn't tired he's down eleven zero and there's a game in forty minutes",
+   "medium.en": "he isn't tired he's down eleven zero and there's a game in forty minutes"
+  },
+  "ok": false
+ },
+ {
+  "id": "e6b",
+  "text": "He isn't even trying to win anymore. He just wants to get back to the place where he started.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.52,
+  "heard": {
+   "large-v3": "he isn't even trying to win anymore he just wants to get back to the place where he started",
+   "medium.en": "he isn't even trying to win anymore he just wants to get back to the place where he started"
+  },
+  "ok": true
+ },
+ {
+  "id": "e7",
+  "text": "His dad calls about fishing on Sunday. Dan lets it ring.",
+  "dur": 3.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "his dad calls about fishing on sunday dan lets it ring",
+   "medium.en": "his dad calls about fishing on sunday dan lets it ring"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "Hey, it's Dad. No reason. Just wanted to hear your voice.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 2.04,
+  "heard": {
+   "large-v3": "hey it's dad no reason just wanted to hear your voice",
+   "medium.en": "hey it's dad no reason just wanted to hear your voice"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "There is always a game on Sunday.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.77,
+  "heard": {
+   "large-v3": "there is always a game on sunday",
+   "medium.en": "there is always a game on sunday"
+  },
+  "ok": true
+ },
+ {
+  "id": "f0",
+  "text": "Then, on a Thursday in October, everything goes right.",
+  "dur": 3.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "then on a thursday in october everything goes right",
+   "medium.en": "then on a thursday in october everything goes right"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "One pick. Two. Three. Four. Five. Six.",
+  "dur": 3.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 1.91,
+  "heard": {
+   "large-v3": "one pick two three four five six",
+   "medium.en": "one pick two three four five six"
+  },
+  "ok": true
+ },
+ {
+  "id": "f10",
+  "text": "One more. And then I'm out. I swear, I'm out.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.24,
+  "tail_cut": false,
+  "wps": 1.92,
+  "heard": {
+   "large-v3": "one more and then i'm out i swear i'm out",
+   "medium.en": "one more and then i'm out i swear i'm out"
+  },
+  "ok": false
+ },
+ {
+  "id": "f2",
+  "text": "The seventh is a kick. Fifty-one yards. The same post that started it all.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "the seventh is a kick fifty one yards the same post that started it all",
+   "medium.en": "the seventh is a kick fifty one yards the same post that started it all"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "The ball goes up.",
+  "dur": 1.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.31,
+  "heard": {
+   "large-v3": "the ball goes up",
+   "medium.en": "the ball goes up"
+  },
+  "ok": true
+ },
+ {
+  "id": "f4",
+  "text": "It goes in.",
+  "dur": 1.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.8,
+  "heard": {
+   "large-v3": "it goes in",
+   "medium.en": "it goes in"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5",
+  "text": "Forty-one thousand dollars.",
+  "dur": 2.07,
+  "both_missed": [
+   "thousand",
+   "dollars"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.93,
+  "heard": {
+   "large-v3": "forty one zero",
+   "medium.en": "forty one zero"
+  },
+  "ok": false
+ },
+ {
+  "id": "f6",
+  "text": "Dan falls on his knees in the kitchen. He laughs so hard that no sound comes out.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "dan falls on his knees in the kitchen he laughs so hard that no sound comes out",
+   "medium.en": "dan falls on his knees in the kitchen he laughs so hard that no sound comes out"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7",
+  "text": "It's enough for all of it. The jar. The car. The small blue door.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.09,
+  "heard": {
+   "large-v3": "it's enough for all of it the jar the car the small blue door",
+   "medium.en": "it's enough for all of it the jar the car the small blue door"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7b",
+  "text": "He can see it. He'll paint the door himself. He'll call Sam. He'll buy back the car, and drive to the lake, and tell his dad everything.",
+  "dur": 8.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "he can see it he'll paint the door himself he'll call sam he'll buy back the car and drive to the lake and tell his dad everything",
+   "medium.en": "he can see it he'll paint the door himself he'll call sam he'll buy back the car and drive to the lake and tell his dad everything"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "All he has to do is press one button. Withdraw.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "all he has to do is press one button withdraw",
+   "medium.en": "all he has to do is press one button withdraw"
+  },
+  "ok": true
+ },
+ {
+  "id": "f9",
+  "text": "The app says it can take a few days. The next game starts in nine minutes.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.06,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "the app says it can take a few days the next game starts in nine minutes",
+   "medium.en": "the app says it can take a few days the next game starts in nine minutes"
+  },
+  "ok": false
+ },
+ {
+  "id": "g0",
+  "text": "At midnight, he has thirty thousand left.",
+  "dur": 3.0,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "at midnight he has thirty zero left",
+   "medium.en": "at midnight he has thirty zero left"
+  },
+  "ok": false
+ },
+ {
+  "id": "g1",
+  "text": "At two, he has twelve. He isn't choosing anymore. He's just pressing.",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "2"
+  ],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 2.46,
+  "heard": {
+   "large-v3": "at two he has twelve he isn't choosing anymore he's just pressing",
+   "medium.en": "at two he has twelve he isn't choosing anymore he's just pressing"
+  },
+  "ok": false
+ },
+ {
+  "id": "g1b",
+  "text": "The app doesn't slow down. It doesn't ask if he's sure. It says, good luck, Dan!",
+  "dur": 5.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "good"
+  ],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": true,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "the app doesn't slow down it doesn't ask if he's sure it says good luck dan",
+   "medium.en": "the app doesn't slow down it doesn't ask if he's sure it says good luck dan"
+  },
+  "ok": false
+ },
+ {
+  "id": "g2",
+  "text": "At ten to five, a tennis player he has never heard of misses a shot, somewhere he couldn't find on a map.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.88,
+  "heard": {
+   "large-v3": "at ten to five a tennis player he has never heard of misses a shot somewhere he couldn't find on a map",
+   "medium.en": "at ten to five a tennis player he has never heard of misses a shot somewhere he couldn't find on a map"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3",
+  "text": "Zero.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 0.4,
+  "heard": {
+   "large-v3": "zero",
+   "medium.en": "zero"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3b",
+  "text": "He refreshes the page. He refreshes it again. As if the money might have just stepped out for a minute.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.53,
+  "heard": {
+   "large-v3": "he refreshes the page he refreshes it again as if the money might have just stepped out for a minute",
+   "medium.en": "he refreshes the page he refreshes it again as if the money might have just stepped out for a minute"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "The sun comes up over the kitchen, like it's any other day.",
+  "dur": 3.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.6,
+  "heard": {
+   "large-v3": "the sun comes up over the kitchen like it's any other day",
+   "medium.en": "the sun comes up over the kitchen like it's any other day"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "Maya is standing in the doorway. She isn't looking at him. She's looking at the jar.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.58,
+  "heard": {
+   "large-v3": "maya is standing in the doorway she isn't looking at him she's looking at the jar",
+   "medium.en": "maya is standing in the doorway she isn't looking at him she's looking at the jar"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "Where is it, Dan?",
+  "dur": 1.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.24,
+  "tail_cut": false,
+  "wps": 4.0,
+  "heard": {
+   "large-v3": "where is it dan",
+   "medium.en": "where is it dan"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "For two years he has had an answer for everything.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "for two years he has had an answer for everything",
+   "medium.en": "for two years he has had an answer for everything"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8",
+  "text": "I almost had it.",
+  "dur": 3.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.3,
+  "heard": {
+   "large-v3": "i almost had it",
+   "medium.en": "i almost had it"
+  },
+  "ok": true
+ },
+ {
+  "id": "g9",
+  "text": "And for the first time, he hears it.",
+  "dur": 2.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.64,
+  "heard": {
+   "large-v3": "and for the first time he hears it",
+   "medium.en": "and for the first time he hears it"
+  },
+  "ok": false
+ },
+ {
+  "id": "h0",
+  "text": "Here is what the app always knew. A near miss lights up some of the same places in your brain as a win. You lose, and you want to go again.",
+  "dur": 8.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.96,
+  "tail_cut": false,
+  "wps": 3.58,
+  "heard": {
+   "large-v3": "here is what the app always knew a near miss lights up some of the same places in your brain as a win you lose and you want to go again",
+   "medium.en": "here is what the app always knew a near miss lights up some of the same places in your brain as a win you lose and you want to go again"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "So a bet with seven legs is not a bet. It's a machine for making almosts.",
+  "dur": 4.87,
+  "both_missed": [
+   "almosts"
+  ],
+  "extra_both": [
+   "almost"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 1.02,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "so a bet with seven legs is not a bet it's a machine for making almost",
+   "medium.en": "so a bet with seven legs is not a bet it's a machine for making almost"
+  },
+  "ok": false
+ },
+ {
+  "id": "h2",
+  "text": "People who keep winning often get limited. People who keep losing get a Kyle.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "people who keep winning often get limited people who keep losing get a kyle",
+   "medium.en": "people who keep winning often get limited people who keep losing get a kyle"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "It was never about football. And it was never about being smart. Smart people have better reasons.",
+  "dur": 5.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.9,
+  "heard": {
+   "large-v3": "it was never about football and it was never about being smart smart people have better reasons",
+   "medium.en": "it was never about football and it was never about being smart smart people of better reasons"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3b",
+  "text": "Dan had very good reasons. He had a spreadsheet.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "dan had very good reasons he had a spreadsheet",
+   "medium.en": "dan had very good reasons he had a spreadsheet"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4",
+  "text": "Maya doesn't shout. She packs a bag, takes the drawing off the jar, and goes to her sister's.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "maya doesn't shout she packs a bag takes the drawing off the jar and goes to her sister's",
+   "medium.en": "maya doesn't shout she packs a bag takes the drawing off the jar and goes to her sister's"
+  },
+  "ok": true
+ },
+ {
+  "id": "h5",
+  "text": "At the door, she stops.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.42,
+  "heard": {
+   "large-v3": "at the door she stops",
+   "medium.en": "at the door she stops"
+  },
+  "ok": true
+ },
+ {
+  "id": "h6",
+  "text": "I didn't need the house. I needed you in the room.",
+  "dur": 3.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 3.24,
+  "heard": {
+   "large-v3": "i didn't need the house i needed you in the room",
+   "medium.en": "i didn't need the house i needed you in the room"
+  },
+  "ok": true
+ },
+ {
+  "id": "i0",
+  "text": "Dan does three things that week. They take four minutes. They're the hardest four minutes of his life.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "dan does three things that week they take four minutes they're the hardest four minutes of his life",
+   "medium.en": "dan does three things that week they take four minutes they're the hardest four minutes of his life"
+  },
+  "ok": true
+ },
+ {
+  "id": "i1",
+  "text": "He locks himself out of every app. There's a button for that too. It's very small.",
+  "dur": 5.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.06,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "he locks himself out of every app there's a button for that too it's very small",
+   "medium.en": "he locks himself out of every app there's a button for that too it's very small"
+  },
+  "ok": false
+ },
+ {
+  "id": "i10",
+  "text": "It will take him three years to pay everybody back. Some of them more than money.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "it will take him three years to pay everybody back some of them more than money",
+   "medium.en": "it will take him three years to pay everybody back some of them more than money"
+  },
+  "ok": true
+ },
+ {
+  "id": "i11",
+  "text": "One evening, there's a message from Maya. No words. Just a photo.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.77,
+  "heard": {
+   "large-v3": "one evening there's a message from maya no words just a photo",
+   "medium.en": "one evening there's a message from maya no words just a photo"
+  },
+  "ok": true
+ },
+ {
+  "id": "i12",
+  "text": "The drawing, on a new jar. And next to it, one coin.",
+  "dur": 3.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.53,
+  "heard": {
+   "large-v3": "the drawing on a new jar and next to it one coin",
+   "medium.en": "the drawing on a new jar and next to it one coin"
+  },
+  "ok": true
+ },
+ {
+  "id": "i13",
+  "text": "If this is you, or somebody you love, there are people who answer the phone tonight. It's free. The number is below.",
+  "dur": 6.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "if this is you or somebody you love there are people who answer the phone tonight it's free the number is below",
+   "medium.en": "if this is you or somebody you love there are people who answer the phone tonight it's free the number is below"
+  },
+  "ok": true
+ },
+ {
+  "id": "i14",
+  "text": "You don't have to win it back. You just have to stop almost.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 4.15,
+  "heard": {
+   "large-v3": "you don't have to win it back you just have to stop almost",
+   "medium.en": "you don't have to win it back you just have to stop almost"
+  },
+  "ok": true
+ },
+ {
+  "id": "i1b",
+  "text": "Kyle writes one more time. Then he never writes again.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "kyle writes one more time then he never writes again",
+   "medium.en": "kyle writes one more time then he never writes again"
+  },
+  "ok": true
+ },
+ {
+  "id": "i2",
+  "text": "He gives his dad his bank card, and the whole truth.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "he gives his dad his bank card and the whole truth",
+   "medium.en": "he gives his dad his bank card and the whole truth"
+  },
+  "ok": true
+ },
+ {
+  "id": "i3",
+  "text": "His dad is quiet for a while.",
+  "dur": 2.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "his dad is quiet for a while",
+   "medium.en": "his dad is quiet for a while"
+  },
+  "ok": true
+ },
+ {
+  "id": "i4",
+  "text": "Okay. Sunday. Six o'clock. Bring a coat.",
+  "dur": 5.0,
+  "both_missed": [
+   "o'clock"
+  ],
+  "extra_both": [
+   "'clock",
+   "o"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 1.4,
+  "heard": {
+   "large-v3": "okay sunday six o 'clock bring a coat",
+   "medium.en": "okay sunday six o 'clock bring a coat"
+  },
+  "ok": false
+ },
+ {
+  "id": "i5",
+  "text": "The lake is flat and grey. Nothing happens for three hours.",
+  "dur": 3.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.06,
+  "heard": {
+   "large-v3": "the lake is flat and grey nothing happens for three hours",
+   "medium.en": "the lake is flat and grey nothing happens for three hours"
+  },
+  "ok": true
+ },
+ {
+  "id": "i6",
+  "text": "No score. No countdown. His hands don't know what to do.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "no score no countdown his hands don't know what to do",
+   "medium.en": "no score no countdown his hands don't know what to do"
+  },
+  "ok": true
+ },
+ {
+  "id": "i6b",
+  "text": "In his pocket, the phone is quiet. He keeps reaching for it anyway, like a missing tooth.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.94,
+  "tail_cut": false,
+  "wps": 3.11,
+  "heard": {
+   "large-v3": "in his pocket the phone is quiet he keeps reaching for it anyway like a missing tooth",
+   "medium.en": "in his pocket the phone is quiet he keeps reaching for it anyway like a missing tooth"
+  },
+  "ok": true
+ },
+ {
+  "id": "i7",
+  "text": "Then the line moves. He pulls. The fish is there, and then it isn't.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.13,
+  "heard": {
+   "large-v3": "then the line moves he pulls the fish is there and then it isn't",
+   "medium.en": "then the line moves he pulls the fish is there and then it isn't"
+  },
+  "ok": true
+ },
+ {
+  "id": "i8",
+  "text": "Oh! You almost had it!",
+  "dur": 3.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 1.63,
+  "heard": {
+   "large-v3": "oh you almost had it",
+   "medium.en": "oh you almost had it"
+  },
+  "ok": true
+ },
+ {
+  "id": "i9",
+  "text": "Dan starts to laugh. Then he isn't laughing. His dad puts a hand on his back and leaves it there.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.66,
+  "heard": {
+   "large-v3": "dan starts to laugh then he isn't laughing his dad puts a hand on his back and leaves it there",
+   "medium.en": "dan starts to laugh then he isn't laughing his dad puts a hand on his back and leaves it there"
+  },
+  "ok": true
+ }
+]
