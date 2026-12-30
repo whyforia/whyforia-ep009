@@ -33,7 +33,7 @@ GAPS = {
     "i1": 1.1, "i2": 1.3, "i3": 1.6, "i4": 1.6, "i5": 1.4, "i6b": 1.3, "i7": 1.4, "i8": 1.8, "i9": 1.8, "i10": 1.3, "i11": 1.3, "i12": 1.8, "i13": 1.6,
 }
 LEAD_IN = 1.6     # music alone before the first word
-TAIL = 6.0        # after the last word
+TAIL = 14.0       # end screen (subscribe + next video)
 
 # ------------------------------------------------------------------ music: only a few short, quiet moments
 # Owner, 8 Dec 2026: no music under the whole video, no bell motif, never two pieces at once.

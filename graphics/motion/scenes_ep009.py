@@ -219,6 +219,9 @@ def _(c,t,d): darkroom(c,t,"10352A",960,520,LUCK2,.3); bigphone(c,"dan26",lambda
 def thumb(c,x,y,s):
     if s<.02: return
     c.save(); c.translate(x,y); c.scale(s,s); sk=LUCK2; rrect(c,-24,-104,50,120,24); fillstroke(c,sk,8); rrect(c,-46,-34,136,120,30); fillstroke(c,sk,8); [line(c,34,-4+i*28,86,-4+i*28,INK,5) for i in range(3)]; rrect(c,-96,-26,52,120,8); fillstroke(c,BLUE,8); c.restore()
+# second drawings for the longer lines
+@shot("d1",1)
+def _(c,t,d): darkroom(c,t); bigphone(c,"dan26",lambda x,y,w,h:(rrect(c,x-18,y-18,w+36,h+36,56),fillstroke(c,hexc("111318"),8),rrect(c,x,y,w,h,42),rgba(c,hexc("131A33")),c.fill(),circle(c,x+w/2,y+h*.26,92,hexc("2A3868"),LUCK2,8),K.line(c,[(x+w/2-44,y+h*.29),(x+w/2-54,y+h*.225),(x+w/2-22,y+h*.25),(x+w/2,y+h*.215),(x+w/2+22,y+h*.25),(x+w/2+54,y+h*.225),(x+w/2+44,y+h*.29),(x+w/2-44,y+h*.29)],8,LUCK2),T(c,"VIP HOST",x+w/2,y+h*.45,92,WHITE,face="Bebas Neue",bold=False),T(c,"Kyle",x+w/2,y+h*.52,54,LUCK2),[ (rrect(c,x+w*.14,y+h*(.60+i*.11),w*.72,78,39),fillstroke(c,hexc("24305A"),5),T(c,q,x+w/2,y+h*(.60+i*.11)+54,42)) for i,q in enumerate(("day","night","always")) if t>.2+i*.4]),t=t)
 # ------------------------------------------------------------------------------------------------ e
 @shot("e0")
 def _(c,t,d): counter(c,t,"night",620,fill=.7); chap(t,d,4,"THE JAR",hexc("6FB7D6")); person(c,"dan26",1130,1010,.80,mood="worried",look=(-.7,.1),t=t)
@@ -249,10 +252,14 @@ def _(c,t,d): darkroom(c,t,"2A1220",960,520,LOSE,.3); bigphone(c,"dan26",lambda 
 def _(c,t,d): wall(c,hexc("3A3F6A"),hexc("424878")); floor(c,hexc("8E6E4E")); circle(c,960,380,250,WHITE,INK,14); [line(c,960+math.sin(i*TAU/12)*215,380-math.cos(i*TAU/12)*215,960+math.sin(i*TAU/12)*235,380-math.cos(i*TAU/12)*235,INK,9) for i in range(12)]; m=20*TAU/60+t*.1; line(c,960,380,960+math.sin(m)*185,380-math.cos(m)*185,INK,14); line(c,960,380,960+math.sin(5.6)*125,380-math.cos(5.6)*125,INK,20); line(c,960,380,960+math.sin(t*TAU/3)*195,380-math.cos(t*TAU/3)*195,CORAL,6); circle(c,960,380,16,INK); T(c,"game in 40 min",960,780,96,LUCK2)
 @shot("e6b")
 def _(c,t,d): grad(c,hexc("0B0C22"),hexc("1B1A33"),0,H); off=(t*90)%80; [ (c.rectangle(560,-80+i*80+off,800,18),rgba(c,hexc("6E6A8E")),c.fill()) for i in range(16)]; rrect(c,500,-20,60,1120,0); fillstroke(c,hexc("3A3766"),7); rrect(c,1360,-20,60,1120,0); fillstroke(c,hexc("3A3766"),7); T(c,"START",960,120,100,LUCK2,face="Bebas Neue",bold=False); person(c,"dan26",960,990,.62,pose="stand_walk",mood="worried",look=(0,-.7),t=t*1.3)
+@shot("e6b",1)
+def _(c,t,d): grad(c,hexc("0B0C22"),hexc("1B1A33"),0,H); T(c,"START",330,560,120,LUCK2,face="Bebas Neue",bold=False); line(c,200,620,1760,620,WHITE,10); line(c,330,585,330,655,LUCK2,14); u=ease_in_out(clamp(t/d)); x=1180+430*u; circle(c,x,620,34,LOSE,INK,8); [T(c,"-$",x-10+i*4,540-i*0,70,LOSE) for i in range(1)]; [K.line(c,[(700+i*150,600),(660+i*150,620),(700+i*150,640)],8,LUCK2,.35+.4*((t*2+i*.3)%1)) for i in range(4) if 700+i*150<x-60]; T(c,"DAN",x,720,64,WHITE)
 @shot("e7")
 def _(c,t,d): flat(c,t,"day"); sofa(c,960,700); seated(c,"dan26",960,700,.62,mood="sad",look=(.6,.5),t=t); rrect(c,1280,740,320,30,8); fillstroke(c,WOOD,7); [ (rrect(c,1300+i*250,770,26,90,4),fillstroke(c,WOOD2,6)) for i in(0,1)]; b=4*math.sin(t*70); rrect(c,1370+b,716,140,24,6); fillstroke(c,INK,4); glowc(c,1440,700,130,LUCK2,.5); [ (c.new_path(),c.arc(1440,700,50+k*34+(t*40)%34,-2.4,-.7),outline(c,6,.7,WHITE)) for k in(0,1)]; T(c,"DAD",1440,560,64,WHITE)
 @shot("e8")
 def _(c,t,d): kitchen(c,t,window_sky="day"); person(c,"dad",960,1090,.92,pose="call",mood="smile",look=(-.2,.05),t=t,talk=t<d*.85)
+@shot("e8",1)
+def _(c,t,d): darkroom(c,t,"22304E"); bigphone(c,"dan26",lambda x,y,w,h:(rrect(c,x-18,y-18,w+36,h+36,56),fillstroke(c,hexc("111318"),8),rrect(c,x,y,w,h,42),rgba(c,WHITE),c.fill(),T(c,"Voicemail",x+w/2,y+100,46,GREY),T(c,"Dad",x+w/2,y+h*.30,110,INK),[ (rrect(c,x+46+i*25,y+h*.50-(14+58*abs(math.sin(i*1.7+t*5)))/2,13,14+58*abs(math.sin(i*1.7+t*5)),6),rgba(c,BLUE),c.fill()) for i in range(15)],T(c,"not played",x+w/2,y+h*.66,44,CORAL)),t=t)
 @shot("e9")
 def _(c,t,d):
     grad(c,hexc("22304E"),hexc("14121E"),0,H)
@@ -262,6 +269,8 @@ def _(c,t,d):
 def _(c,t,d): kitchen(c,t,window_sky="night"); chap(t,d,5,"SEVEN OUT OF SEVEN",LUCK); person(c,"dan26",1240,1010,.78,pose="phone",mood="oh",look=(.05,.55),t=t); None
 @shot("f1")
 def _(c,t,d): darkroom(c,t); bigphone(c,"dan26",lambda x,y,w,h: legs(c,t,x,y,w,h,["w"]*6+["?"],.1,d/7.4,"$250","$41,000"),t=t)
+@shot("f1",1)
+def _(c,t,d): darkroom(c,t,"14121E",960,900,LUCK,.45); person(c,"dan26",960,1440,1.12,pose="phone",mood="oh",look=(0,.6),t=t); [T(c,str(i+1),300+i*0 if i<0 else (330 if i%2==0 else 1590),300+(i//2)*270,180,LUCK if t>i*d/6.5 else hexc("2A3A34"),face="Bebas Neue",bold=False) for i in range(6)]
 @shot("f2")
 def _(c,t,d): stadium(c,t); posts(c,960,420,.62); u=1; football(c,960,930,1.5,-1.57); person(c,"guest2",420,1010,.01) if False else None; T(c,"51",330,980,170,WHITE,face="Bebas Neue",bold=False); T(c,"51",1590,980,170,WHITE,face="Bebas Neue",bold=False)
 @shot("f2",1)
@@ -285,6 +294,8 @@ def _(c,t,d):
     if t>d*.38: car_back(c,960,760,.75*pop(t,d*.38,.4),packed=False)
     if t>d*.60: k=pop(t,d*.60,.4); c.save(); c.translate(1500,740); c.scale(k,k); rrect(c,-120,-460,240,460,10); fillstroke(c,DOOR,10); circle(c,84,-220,15,LUCK2,INK,6); rrect(c,-80,-410,160,130,8); fillstroke(c,hexc("9FD8FF"),7); c.restore()
     line(c,120,760,1800,760,INK,8)
+@shot("f7",1)
+def _(c,t,d): grad(c,hexc("8FD3FF"),hexc("E8F7FF"),0,H); rrect(c,300,60,1320,1100,10); fillstroke(c,hexc("F7EBD0"),10); rrect(c,760,250,400,840,10); fillstroke(c,DOOR,12); rrect(c,830,330,260,210,10); fillstroke(c,hexc("FFE9A8"),9); line(c,960,330,960,540,INK,7); circle(c,1100,700,24,LUCK2,INK,8); T(c,"24",960,650,90,WHITE,face="Bebas Neue",bold=False); rrect(c,700,1050,520,60,8); fillstroke(c,hexc("C9A27A"),9)
 @shot("f7b")
 def _(c,t,d): grad(c,hexc("8FD3FF"),hexc("E8F7FF"),0,860); c.rectangle(0,860,W,220); rgba(c,hexc("6BAF6E")); c.fill(); house_front(c,960,880,1050,620,hexc("F7EBD0")); rrect(c,860,560,200,320,8); fillstroke(c,hexc("DADFE6"),8); c.save(); rrect(c,864,564,192,312,6); c.clip(); c.rectangle(860,560,200,320*clamp(t/(d*.9))); rgba(c,DOOR); c.fill(); c.restore(); circle(c,1034,730,12,LUCK2,INK,5); person(c,"dan26",1290,960,.50,pose="hand_up_small",mood="smile",look=(-.6,0),t=t); line(c,1290+105,960-355-20,1290+75,960-440,WOOD2,12)
 @shot("f7b",1)
@@ -303,6 +314,8 @@ def _(c,t,d):
     bigphone(c,"dan26",lambda x,y,w,h:(appbg(c,x,y,w,h),T(c,"NEXT GAME",x+w/2,y+h*.32,76,WHITE,face="Bebas Neue",bold=False),T(c,f"{s//60:02d}:{s%60:02d}",x+w/2,y+h*.50,124,LUCK2,face="Space Mono"),rrect(c,x+w*.12,y+h*.64,w*.76,110,55),fillstroke(c,mix(LUCK,WHITE,.18+.18*math.sin(t*6)),6),T(c,"BET $41,000",x+w/2,y+h*.64+74,50)),t=t)
 @shot("f10")
 def _(c,t,d): darkroom(c,t,"1B1A33",960,900,LUCK,.4); person(c,"dan26",960,1430,1.12,pose="phone",mood="worried",look=(0,.35),t=t,talk=t<d*.85)
+@shot("f10",1)
+def _(c,t,d): grad(c,LUCKD,INK,0,H); [ (rrect(c,500,y,920,230,115),fillstroke(c,col,12),T(c,q,960,y+160,z,WHITE,face="Bebas Neue",bold=False)) for y,col,q,z in((170,hexc("22483A"),"WITHDRAW",140),(560,mix(LUCK,WHITE,.12+.12*math.sin(t*6)),"ONE MORE",170))]; u=ease_in_out(clamp(t/(d*.75))); finger(c,1130,400+350*u,1.0,"dan26")
 # ------------------------------------------------------------------------------------------------ g
 def slide(c,t,d,v0,v1,key="dan26",clock="00:00",bgc="2A1220"): darkroom(c,t,bgc,960,520,LOSE,.3); bigphone(c,key,lambda x,y,w,h:(balance(c,x,y,w,h,money(dcount(v0,v1,t,d,.1,.75)),WHITE,"BALANCE","BET"),T(c,clock,x+w/2,y+h*.80,60,hexc("9FC7B8"),face="Space Mono")),t=t)
 @shot("g0")
@@ -378,6 +391,8 @@ def _(c,t,d): grad(c,hexc("FFE0A8"),hexc("E8B878"),0,H); glowc(c,960,480,760,WHI
 def yh(h):
     """the hands of someone 0.48 tall sitting with the hips on y=850"""
     return 850-.48*(h*.56-485)
+@shot("h6",1)
+def _(c,t,d): flat(c,t,"grey"); sofa(c,960,700,900); person(c,"dan26",330,1010,.01) if False else None; T(c,"",0,0); c.save(); c.set_dash([26,20]); rrect(c,1060,420,260,290,40); outline(c,8,.7,WHITE); c.set_dash([]); c.restore(); seated(c,"maya26",730,700,.62,mood="sad",look=(.7,.1),t=t)
 @shot("i0")
 def _(c,t,d): grad(c,hexc("22304E"),hexc("3E5478"),0,H); chap(t,d,8,"FOUR MINUTES",MINT); [ (rrect(c,430,230+i*190,1060,150,24),fillstroke(c,WHITE,8),circle(c,520,305+i*190,38,WHITE,INK,7),T(c,s,600,326+i*190,62,INK,"left")) for i,s in enumerate(("lock the apps","give Dad the card","tell him everything"))]
 @shot("i0",1)
@@ -396,6 +411,8 @@ def _(c,t,d): kitchen(c,t,window_sky="grey"); person(c,"dan26",600,1010,.78,pose
 def _(c,t,d): kitchen(c,t,window_sky="grey"); person(c,"dad",960,1330,1.06,mood="flat",look=(-.1,.45 if t<d*.5 else .05),t=t)
 @shot("i4")
 def _(c,t,d): kitchen(c,t,window_sky="grey"); person(c,"dad",980,1130,.95,mood="smile",look=(-.5,0),t=t,talk=t<d*.85)
+@shot("i4",1)
+def _(c,t,d): wall(c,hexc("8A9A6E"),hexc("93A377")); floor(c,hexc("7A5A3C")); line(c,560,220,1360,220,INK,18); line(c,560,220,1360,220,WOOD,10); c.new_path(); [c.line_to(*q) for q in((700,250),(860,250),(930,360),(900,470),(870,440),(870,800),(690,800),(690,440),(660,470),(630,360))]; c.close_path(); fillstroke(c,hexc("4F6B4A"),10); line(c,780,250,780,800,INK,6); [circle(c,800,340+i*90,9,LUCK2,INK,4) for i in range(5)]; K.line(c,[(1150,225),(1150,860)],14,hexc("C98B45")); K.line(c,[(1230,225),(1230,860)],14,hexc("A86F30")); circle(c,1150,640,26,hexc("8A8F98"),INK,6); circle(c,1230,640,26,hexc("8A8F98"),INK,6); T(c,"SUNDAY 6:00",960,985,84,WHITE)
 @shot("i5")
 def _(c,t,d): lake(c,t); pier(c,900); [ (rrect(c,x-90,846,180,28,8),fillstroke(c,WOOD2,6),rrect(c,x-76,872,18,110,3),fillstroke(c,WOOD2,5),rrect(c,x+58,872,18,110,3),fillstroke(c,WOOD2,5)) for x in(720,1120)]; seated(c,"dadc",720,850,.48,mood="flat",look=(.3,0),t=t,pose="hold"); seated(c,"danc",1120,850,.48,mood="flat",look=(-.3,0),t=t,pose="hold"); yy=850-(1150*.70-485+(.44-.30)*0)*.48-0; rod(c,722,yh(1110),400,430,320,690,t); rod(c,1122,yh(1150),1450,430,1540,700,t); [circle(c,x+q*22,yh(h_),12,SKIN["danc"],INK,4) for x,h_ in((720,1110),(1120,1150)) for q in(-1,1)]
 @shot("i5",1)
@@ -428,6 +445,8 @@ def _(c,t,d): wall(c,hexc("E9DCC6"),hexc("E2D3BA")); floor(c,hexc("A97C52")); re
 def _(c,t,d): street(c,t,"dusk"); person(c,"dan30",600,1010,.80,mood="sad",look=(.6,0),t=t,talk=t<d*.6); person(c,"sam30",1300,1010,.80,mood="flat" if t<d*.6 else "smile",look=(-.6,0),t=t)
 @shot("i11")
 def _(c,t,d): flat(c,t,"dawn"); person(c,"dan30",960,1010,.80,pose="phone",mood="oh",look=(.05,.55),t=t); None
+@shot("i11",1)
+def _(c,t,d): darkroom(c,t,"2A3E6E",960,520,LUCK2,.3); bigphone(c,"dan30",lambda x,y,w,h: (phone_screen(c,t,x,y,w,h,[],"Maya"),t>.5 and (rrect(c,x+34,y+180,w-150,300,26),fillstroke(c,hexc("DDE3F0"),6),T(c,"photo",x+34+(w-150)/2,y+350,46,GREY))),t=t)
 @shot("i12")
 def _(c,t,d):
     darkroom(c,t,"2A3E6E",960,520,LUCK2,.3)
