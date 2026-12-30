@@ -4,6 +4,8 @@
 **ALMOST | An Animated Short Film** (channel format, 25 Dec)
 Direct alternative, for an A/B title test: **He Won $41,000. Then He Pressed One More.**
 
+Situation title (30 Dec research, `whyforia-core/research/title-psychology.md`: titles that tell the whole situation did 27–106k on a 463-subscriber channel, labels did 1–3k): **He Was One Kick Away From $340. Two Years Later, He Lost the House. | An Animated Film**
+
 ## Thumbnail
 `thumbnails/ep009/A_41000.jpg` (recommended), `B_so_close.jpg`
 
